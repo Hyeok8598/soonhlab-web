@@ -1,0 +1,5 @@
+<template>
+  <section class="py-24">
+    <slot />
+  </section>
+</template>
